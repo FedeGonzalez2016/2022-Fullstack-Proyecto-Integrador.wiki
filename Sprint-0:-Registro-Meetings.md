@@ -21,11 +21,11 @@
 -Aclaración de dudas por parte del Product Owner de los objetivos a realizar.<br>
 
 
-#Cuarto encuentro: Miércoles 29/09
+# Cuarto encuentro: Miércoles 29/09
 
 ## Planning Meeting (Presentación de bocetos)
 
-##Objetivos:
+## Objetivos:
 - Presentación de bocetos de Wordpress. <br>
 - Presentación de bocetos de página web del Hotel. <br>
 - presentación de documentación sobre los requerimientos, historias de usuarios y casos de uso. <br>

@@ -15,3 +15,16 @@
 -Modificar estructura de carpetas para mayor orden y organización.<br>
 -Síntesis de las actividades a realizar y Resolución de dudas.<br>
 -Agregar rama "Testing" para experimentación libre de los diferentes integrantes del equipo según vayan adquiriendo conocimientos.<br>
+
+# Sexto encuentro: Martes 11/10.
+
+## Daily Meeting (Segunda reunión de Sprint 1).
+
+## Objetivo:
+
+-Presentación de los trabajo entre los diferentes equipos, para transparencia, resolución de dudas y compartir conocimientos adquiridos.<br>
+-Equipo Frontend presenta diferentes vistas en html, css y Bootstrap.<br>
+-Equipo Backend muestra código experimental en Python, Conexiones a base de datos de prueba y dashboard experimental.<br>
+-Equipo Bases de datos demuestra Diagrama relacional realizado en Workbench.<br>
+-Equipo Wordpress presenta Página institucional ya en funcionamiento y avances de Página "Equipo".<br>
+-Además, se presenta prototipos de interfaz interna de frontend (una vez logueado el usuario) realizados en Figma.<br>

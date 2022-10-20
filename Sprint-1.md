@@ -28,3 +28,12 @@
 -Equipo Bases de datos demuestra Diagrama relacional realizado en Workbench.<br>
 -Equipo Wordpress presenta Página institucional ya en funcionamiento y avances de Página "Equipo".<br>
 -Además, se presenta prototipos de interfaz interna de frontend (una vez logueado el usuario) realizados en Figma.<br>
+
+# Septimo encuentro: Martes 15/10.
+
+## Daily Meeting (Tercer reunión de Sprint 1).
+
+## Objetivo:
+- Exposición de los trabajos finalizados de los diferentes equipos. <br>
+- Resolución de dudas. <br>
+- Ultimación de detalles y coordinación para la entrega del Sprint 1. <br>

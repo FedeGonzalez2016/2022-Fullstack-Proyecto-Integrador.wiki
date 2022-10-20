@@ -29,7 +29,7 @@
 -Equipo Wordpress presenta Página institucional ya en funcionamiento y avances de Página "Equipo".<br>
 -Además, se presenta prototipos de interfaz interna de frontend (una vez logueado el usuario) realizados en Figma.<br>
 
-# Septimo encuentro: Martes 15/10.
+# Septimo encuentro: Sábado 15/10.
 
 ## Daily Meeting (Tercer reunión de Sprint 1).
 

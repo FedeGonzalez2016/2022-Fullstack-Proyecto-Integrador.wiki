@@ -1,1 +1,0 @@
-Aquí podrán ir viendo los avances del Proyecto Integrador, llevados a cabo por el equipo N°29, perteneciente a la carrera "Desarrollo Web y Aplicaciones Digitales" de la Cohorte 2022, del Instituto Superior Politécnico de Córdoba (ISPC)

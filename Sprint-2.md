@@ -1,6 +1,6 @@
 # Octavo encuentro: Martes 18/10.
 
-## Review Sprint 1 - Planning Meeting (Primera Reunión Sprint 2).
+## Sprint 1 - Planning Meeting (Primera Reunión Sprint 2).
 
 ## Objetivo:
 

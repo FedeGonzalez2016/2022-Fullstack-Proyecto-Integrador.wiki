@@ -31,9 +31,16 @@
 
 # Septimo encuentro: Sábado 15/10.
 
-## Daily Meeting (Tercer reunión de Sprint 1).
+## Review (Tercer reunión de Sprint 1).
 
 ## Objetivo:
 - Exposición de los trabajos finalizados de los diferentes equipos. <br>
 - Resolución de dudas. <br>
 - Ultimación de detalles y coordinación para la entrega del Sprint 1. <br>
+
+## Retrospective.
+
+## Objetivo:
+- Puesta en común de las percepciones individuales del desempeño del grupo. <br>
+- Lluvia de ideas para el próximo sprint. <br>
+

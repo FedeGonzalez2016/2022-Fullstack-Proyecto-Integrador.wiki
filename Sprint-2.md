@@ -1,6 +1,6 @@
 # Octavo encuentro: Martes 18/10.
 
-## Sprint 1 - Planning Meeting (Primera Reunión Sprint 2).
+## Planning Meeting (Primera Reunión Sprint 2).
 
 ## Objetivo:
 
@@ -11,6 +11,17 @@
 *Equipo de Documentación. <br>
 - Resolución de dudas e intercambio de ideas <br>
 - Modificar las interfaces internas, igualando la estética y el diseño del sitio web del hotel. <br>
+
+
+# Noveno encuentro: Miércoles 26/10.
+
+## Daily Meeting (Segunda Reunión Sprint 2).
+
+## Objetivo:
+
+- Recomendaciones y puntos a tener en cuenta para el avance exitoso del sprint, por parte del Scrum Master. <br>
+- Exposición de los avances de los diferentes equipos: frontend, backend y documentación<br>
+- Resolución de conflictos con GitHub <br>
 
 
 

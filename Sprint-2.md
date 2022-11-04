@@ -20,9 +20,17 @@
 ## Objetivo:
 
 - Recomendaciones y puntos a tener en cuenta para el avance exitoso del sprint, por parte del Scrum Master. <br>
-- Exposición de los avances de los diferentes equipos: frontend, backend y documentación<br>
-- Resolución de conflictos con GitHub <br>
+- Exposición de los avances de los diferentes equipos: frontend, backend y documentación.<br>
+- Resolución de conflictos con GitHub. <br>
 
+# Décimo encuentro: Martes 1/11.
+## Daily Meeting (Tercer Reunión Sprint 2).
+
+## Objetivo:
+
+- Exposición de los avances de los diferentes equipos: frontend, backend y documentación.<br>
+- Exposición del avance del Sitio Web institucional desarrollado en Wordpress. <br>
+- Resolución de dudas e intercambio de ideas respecto al Sitio Web mencionado en el punto anterior. <br>
 
 
 

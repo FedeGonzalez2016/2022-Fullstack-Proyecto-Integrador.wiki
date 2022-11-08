@@ -32,6 +32,14 @@
 - Exposición del avance del Sitio Web institucional desarrollado en Wordpress. <br>
 - Resolución de dudas e intercambio de ideas respecto al Sitio Web mencionado en el punto anterior. <br>
 
+# Décimo primer encuentro: Lunes 7/11.
+## Daily Meeting - Subequipo Backend(Cuarta Reunión Sprint 2).
 
+## Objetivo:
+
+- Repaso de todo el backend.<br>
+- Detección de errores y Bugs, para posterior solución de los mismos. <br>
+- Integración de las partes como un "todo". <br>
+- Organización de partes para grabación del vídeo<br>
 
 

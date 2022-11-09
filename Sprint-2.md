@@ -33,7 +33,7 @@
 - Resolución de dudas e intercambio de ideas respecto al Sitio Web mencionado en el punto anterior. <br>
 
 # Décimo primer encuentro: Lunes 7/11.
-## Daily Meeting - Subequipo Backend(Cuarta Reunión Sprint 2).
+## Daily Meeting - Subequipo Backend (Cuarta Reunión Sprint 2).
 
 ## Objetivo:
 
@@ -42,4 +42,11 @@
 - Integración de las partes como un "todo". <br>
 - Organización de partes para grabación del vídeo<br>
 
+# Décimo segundo encuentro: Martes 8/11.
+## Daily Meeting - (Quinta Reunión Sprint 2).
 
+## Objetivo:
+
+- Exposición del equipo Frontend y Wordpress. <br>
+- Exposición y explicación del código por parte del equipo Backend. <br>
+- Organización del contenido del video de presentación. <br>
